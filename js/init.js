@@ -1,12 +1,10 @@
 (() => {
-  let theme = "dark";
+  const replay = new URLSearchParams(location.search).get("opening") === "replay";
+  let seen = false;
   try {
-    theme = localStorage.getItem("shosei-theme") || "dark";
+    seen = sessionStorage.getItem("shosei-opening") === "1";
   } catch (e) {}
-  document.documentElement.setAttribute("data-theme", theme);
-  try {
-    if (sessionStorage.getItem("shosei-opening") === "1") document.documentElement.setAttribute("data-opening", "seen");
-  } catch (e) {}
+  if (replay || (!seen && !location.hash)) document.documentElement.dataset.opening = "play";
 
   const viewport = document.querySelector('meta[name="viewport"]');
   const fixViewport = () => {

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja" data-theme="dark">
+<html lang="ja">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,40 +16,42 @@
 <link rel="canonical" href="https://shosei1227.github.io/web-design/">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/allura-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;500;600&family=Jost:wght@300;400&family=Zen+Kaku+Gothic+New:wght@300;400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;500;600&family=Jost:wght@300;400&family=Shippori+Mincho:wght@400&display=swap">
 <link rel="stylesheet" href="css/reset.css">
-<link rel="stylesheet" href="css/style.css">
-<script src="js/theme.js"></script>
+<link rel="stylesheet" href="css/style.css?v=allura-1">
+<script src="js/init.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-<script src="js/main.js" defer></script>
+<script src="js/main.js?v=allura-1" defer></script>
 </head>
 <body class="js_top">
-<div class="m_opening js_opening" aria-hidden="true"><span class="m_opening_txt">Shosei Higuchi</span></div>
-<div class="l_canvas js_canvas" aria-hidden="true"></div>
-<div class="l_frame" aria-hidden="true"></div>
-<p class="l_copy">© Shosei Higuchi</p>
-<ul class="m_theme m_theme__fixed" aria-label="表示の色">
-  <li><button class="m_theme_btn js_theme-btn" type="button" data-theme="light">Light</button></li>
-  <li><button class="m_theme_btn js_theme-btn" type="button" data-theme="dark">Dark</button></li>
-</ul>
+<div class="m_opening js_opening" aria-hidden="true">
+  <div class="m_opening_mask"><span class="m_opening_txt js_opening-name">Shosei Higuchi</span></div>
+</div>
+<div class="l_space js_space" aria-hidden="true">
+  <img src="img/ngc-1333.webp" alt="" fetchpriority="high">
+</div>
 <header class="l_header js_header">
-  <p class="l_header_logo"><a href="#top">Shosei Higuchi</a></p>
-  <button class="m_hamburger js_hamburger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="navigation"></button>
-  <nav class="l_header_nav js_navigation" id="navigation" aria-label="メニュー">
+  <div class="l_header_bar">
+    <button class="m_orbit js_menu" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="navigation">
+      <span class="m_orbit_ring" aria-hidden="true"></span>
+    </button>
+    <p class="l_copy">© Shosei Higuchi</p>
+  </div>
+  <div class="l_header_shade js_shade" aria-hidden="true"></div>
+  <nav class="l_header_nav js_navigation" id="navigation" aria-label="メニュー" inert data-lenis-prevent>
     <ul class="l_header_nav_list">
-        <li><a class="l_header_nav_link js_nav-link" href="#works">Works</a></li>
-        <li><a class="l_header_nav_link js_nav-link" href="#index">Index</a></li>
-        <li><a class="l_header_nav_link js_nav-link" href="#about">About</a></li>
-        <li><a class="l_header_nav_link js_nav-link" href="#contact">Contact</a></li>
+        <li><a class="l_header_nav_link js_nav-link" href="#top"><span>Top</span></a></li>
+        <li><a class="l_header_nav_link js_nav-link" href="#news"><span>News</span></a></li>
+        <li><a class="l_header_nav_link js_nav-link" href="#works"><span>Works</span></a></li>
+        <li><a class="l_header_nav_link js_nav-link" href="#index"><span>Index</span></a></li>
+        <li><a class="l_header_nav_link js_nav-link" href="#about"><span>About</span></a></li>
+        <li><a class="l_header_nav_link js_nav-link" href="#contact"><span>Contact</span></a></li>
     </ul>
-    <ul class="m_theme m_theme__inline" aria-label="表示の色">
-  <li><button class="m_theme_btn js_theme-btn" type="button" data-theme="light">Light</button></li>
-  <li><button class="m_theme_btn js_theme-btn" type="button" data-theme="dark">Dark</button></li>
-</ul>
   </nav>
 </header>
 
@@ -57,28 +59,27 @@
   <section class="top_hero" id="top">
     <h1 class="top_hero_name"><span class="js_line">Shosei Higuchi</span></h1>
     <p class="top_hero_role js_fade">Web Design &amp; Development</p>
-    <nav class="top_hero_nav js_fade" aria-label="目次">
-      <ul class="top_hero_nav_list">
-          <li><a class="top_hero_nav_link" href="#works">Works</a></li>
-          <li><a class="top_hero_nav_link" href="#index">Index</a></li>
-          <li><a class="top_hero_nav_link" href="#about">About</a></li>
-          <li><a class="top_hero_nav_link" href="#contact">Contact</a></li>
-      </ul>
-    </nav>
     <div class="top_hero_foot js_fade">
       <div>
         <p class="top_hero_bio">Web design<br>and development.<br>Fifteen works,<br>each made<br>as a piece<br>of its own.</p>
         <p class="top_hero_bio-ja">Webデザイン・制作<br>十五の作品</p>
       </div>
-      <ul class="m_theme m_theme__inline" aria-label="表示の色">
-  <li><button class="m_theme_btn js_theme-btn" type="button" data-theme="light">Light</button></li>
-  <li><button class="m_theme_btn js_theme-btn" type="button" data-theme="dark">Dark</button></li>
-</ul>
     </div>
+    <p class="m_credit"><a href="https://esahubble.org/images/heic2304a/" target="_blank" rel="noopener">NGC 1333 · NASA, ESA, STScI</a> <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
     <p class="top_hero_scroll js_fade" aria-hidden="true">Scroll</p>
   </section>
 
-  <section class="top_show js_show" id="works" style="--n: 15" aria-labelledby="works-title">
+  <section class="l_contents top_news" id="news" aria-labelledby="news-title">
+    <div class="l_container top_news_inner">
+      <h2 class="top_news_title" id="news-title">News</h2>
+      <div class="top_news_body">
+        <p class="top_news_empty">これからの活動を，<span>こちらに記録していきます．</span></p>
+      </div>
+    </div>
+  </section>
+
+  <div id="works">
+  <section class="top_show js_show" style="--n: 15" aria-labelledby="works-title">
     <div class="top_show_pin">
       <div class="top_show_side">
         <h2 class="top_show_title" id="works-title">Selected Works<span>2026 — 015 / 001</span></h2>
@@ -374,6 +375,8 @@
     </div>
   </section>
 
+  </div>
+
   <section class="l_contents top_index" id="index" aria-labelledby="index-title">
     <div class="l_container">
       <h2 class="top_index_head" id="index-title">Index <span>15 projects</span></h2>
@@ -435,6 +438,7 @@
     <nav aria-label="フッター">
       <ul class="l_footer_nav_list">
         <li><a class="l_footer_nav_link" href="#top">Top</a></li>
+        <li><a class="l_footer_nav_link" href="#news">News</a></li>
         <li><a class="l_footer_nav_link" href="#works">Works</a></li>
         <li><a class="l_footer_nav_link" href="#index">Index</a></li>
         <li><a class="l_footer_nav_link" href="#about">About</a></li>
